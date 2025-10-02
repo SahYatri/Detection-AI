@@ -1,0 +1,4 @@
+venv/
+detection_api.log
+yolov8n.pt
+yolov8x.pt
